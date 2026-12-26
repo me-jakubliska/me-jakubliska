@@ -4,7 +4,7 @@
   <a href="mailto:jakub@me-jakubliska.com"><img src="assets/btn-mail.svg" height="44" alt="Write to me"></a>
   <a href="https://me-jakubliska.com"><img src="assets/btn-web.svg" height="44" alt="me-jakubliska.com"></a>
   <a href="https://www.linkedin.com/in/liskajakub-cz/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
-  &nbsp; <a href="README.cs.md">Česky</a>
+  <a href="README.cs.md"><img src="assets/btn-cs.svg" height="44" alt="Česky"></a>
 </p>
 
 I'm a product leader and founder with more than ten years in product and IT, from e-commerce and SAP integrations to AI systems running in production. I take a product from the first brief to daily operations: strategy, roadmap, pricing, AI architecture and delivery.
@@ -62,7 +62,7 @@ Most of my repositories are private because they belong to clients or to the com
 
 - **Product Owner, Shopsys** (2023 to 2024): e-commerce for Packeta, ETA and others, with integrations to SAP and other ERP systems
 - **Project Manager, Sounds Good Agency** (2022 to 2023): Shopify projects for GoPay, ETA and Okay
-- **Co-founder, Lume Eyewear** (2017 to 2020): a Czech design eyewear brand. I ran production, from handmade pieces to a serial run. The Light, Medium & Bold collection by designer Aleš Kachlík was nominated for Czech Grand Design 2018, and Forbes wrote about the brand
+- **Co-founder, Lume Eyewear** (2016 to 2020): a Czech design eyewear brand. I ran production, from handmade pieces to a serial run. The Light, Medium & Bold collection by designer Aleš Kachlík was nominated for Czech Grand Design 2018, and Forbes wrote about the brand
 
 ## Contact
 
